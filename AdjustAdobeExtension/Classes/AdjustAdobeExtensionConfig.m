@@ -39,5 +39,9 @@
     _externalDeviceId = externalDeviceId;
 }
 
+- (void)enableFirstSessionDelay {
+    _isFirstSessionDelayEnabled = YES;
+}
+
 @end
 
