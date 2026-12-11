@@ -268,6 +268,10 @@ static AdjustAdobeExtensionConfig *_configInstance = nil;
             [adjustConfig setDefaultTracker:_configInstance.defaultTracker];
         }
 
+        if (_configInstance.isFirstSessionDelayEnabled) {
+            [adjustConfig enableFirstSessionDelay];
+        }
+
         [adjustConfig setDelegate:self];
 
         switch ([AEPLog logFilter]) {

@@ -26,6 +26,7 @@ NS_ASSUME_NONNULL_BEGIN
 @property (nonatomic, copy, readonly, nonnull) NSString *defaultTracker;
 @property (nonatomic, copy, readonly, nonnull) NSString *externalDeviceId;
 @property (nonatomic, assign) BOOL shouldTrackAttribution;
+@property (nonatomic, assign) BOOL isFirstSessionDelayEnabled;
 
 + (nullable AdjustAdobeExtensionConfig *)configWithEnvironment:(nonnull NSString *)environment;
 
@@ -33,6 +34,7 @@ NS_ASSUME_NONNULL_BEGIN
 - (void)setDeferredDeeplinkReceivedBlock:(CallbackDeferredDeeplinkReceivedBlock _Nullable)deferredDeeplinkReceivedBlock;
 - (void)setDefaultTracker:(NSString *)defaultTracker;
 - (void)setExternalDeviceId:(NSString *)externalDeviceId;
+- (void)enableFirstSessionDelay;
 
 @end
 
